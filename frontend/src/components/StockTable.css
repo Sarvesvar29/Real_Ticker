@@ -1,0 +1,67 @@
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.stock-table thead tr {
+  background: var(--bg3);
+  border-bottom: 1px solid var(--border);
+}
+
+.stock-table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-family: var(--display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.stock-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.stock-table tbody tr {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.stock-table tbody tr:last-child td { border-bottom: none; }
+.stock-table tbody tr:hover td    { background: var(--bg3); }
+.stock-table tbody tr.row-active td { background: rgba(0,229,255,0.05); }
+
+/* Columns */
+.col-rank   { color: var(--muted); font-size: 12px; width: 40px; }
+.col-ticker { font-weight: 700; color: var(--accent); letter-spacing: 1px; }
+.col-name   { color: var(--text); max-width: 200px; }
+.col-price  { font-weight: 700; }
+.col-change { font-weight: 700; }
+.col-volume, .col-mktcap { color: var(--muted); }
+
+/* Analyse button */
+.btn-detail {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+.btn-detail:hover,
+.btn-detail.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(0,229,255,0.06);
+}
